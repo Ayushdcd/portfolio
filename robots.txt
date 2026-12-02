@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayushdcd.github.io/portfolio/sitemap.xml
